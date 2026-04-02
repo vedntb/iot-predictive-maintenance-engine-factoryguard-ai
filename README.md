@@ -65,5 +65,5 @@ I’ll draft a professional LinkedIn post caption once you confirm whether you w
 - “XAI trust with SHAP explanations”.
 
 ## Credits
-This project was built as part of the `Infotact Solutions` Production Machine Learning Assignments (Q4 2025).
+This project was built as part of the `Infotact Solutions` Production Machine Learning Assignments (2026).
 
